@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">App Reparto</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="google_map_api_key">AIzaSyBx2qH7iB9Qv7u8m2i5Ks7XIi1UeNUhXx4</string>
+</resources>
+    

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activities.cliente.direccion.create.ClienteDireccionCreateActivity">
+
+    <include layout="@layout/action_bar" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_marginTop="55dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Completa estos datos"
+            android:textSize="18sp"
+            android:layout_marginTop="30dp"
+            android:layout_marginRight="20dp"
+            android:layout_marginLeft="20dp" />
+
+        <EditText
+            android:id="@+id/edit_text_direccion"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Dirección"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:layout_marginTop="30dp"
+            android:inputType="text"
+            android:textSize="15sp"
+            android:padding="15dp"
+            android:background="@drawable/edicion_texto_custom"
+            />
+
+        <EditText
+            android:id="@+id/edit_text_barrio"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Barrio"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:layout_marginTop="10dp"
+            android:inputType="text"
+            android:textSize="15sp"
+            android:padding="15dp"
+            android:background="@drawable/edicion_texto_custom"
+            />
+
+        <EditText
+            android:id="@+id/edit_text_ref_point"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Ubicación"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:layout_marginTop="10dp"
+            android:inputType="text"
+            android:textSize="15sp"
+            android:padding="15dp"
+            android:background="@drawable/edicion_texto_custom"
+            android:focusable="false"
+            android:clickable="true"
+            android:cursorVisible="false"
+            />
+
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btn_create_direccion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Crear dirección"
+        android:layout_marginRight="20dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="25dp"
+        android:layout_gravity="bottom"
+        android:backgroundTint="@color/rojoFerrari"
+        android:background="@drawable/boton_redondo"
+        />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

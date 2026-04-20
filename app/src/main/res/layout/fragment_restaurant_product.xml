@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".fragments.restaurant.RestaurantProductFragment">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/edit_text_prod_nombre"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Nombre del producto"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:layout_marginTop="25dp"
+            android:inputType="text"
+            android:textSize="15sp"
+            android:padding="15dp"
+            android:background="@drawable/edicion_texto_custom"
+            />
+
+        <EditText
+            android:id="@+id/edit_text_prod_descripcion"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Descripcion del producto"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:layout_marginTop="10dp"
+            android:inputType="textMultiLine"
+            android:textSize="15sp"
+            android:padding="15dp"
+            android:background="@drawable/edicion_texto_custom"
+            />
+        <EditText
+            android:id="@+id/edit_text_prod_precio"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Precio del producto"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:layout_marginTop="10dp"
+            android:inputType="phone"
+            android:textSize="15sp"
+            android:padding="15dp"
+            android:background="@drawable/edicion_texto_custom"
+            />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_horizontal"
+            android:layout_marginTop="20dp">
+
+            <ImageView
+                android:id="@+id/imageview_prod_image1"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/ic_imagen"
+                android:background="@color/blancoCrema"
+                android:layout_marginLeft="11dp"
+                android:layout_marginRight="11dp"/>
+
+            <ImageView
+                android:id="@+id/imageview_prod_image2"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/ic_imagen"
+                android:background="@color/blancoCrema"
+                android:layout_marginLeft="11dp"
+                android:layout_marginRight="11dp"/>
+
+            <ImageView
+                android:id="@+id/imageview_prod_image3"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/ic_imagen"
+                android:background="@color/blancoCrema"
+                android:layout_marginLeft="11dp"
+                android:layout_marginRight="11dp"/>
+        </LinearLayout>
+
+        <Spinner
+            android:id="@+id/spiner_categorias"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_margin="20dp"/>
+
+    </LinearLayout>
+    <Button
+        android:id="@+id/btn_crear_producto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="@drawable/boton_redondo"
+        android:text="Crear producto"
+        android:layout_marginRight="20dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginBottom="65dp"
+        android:layout_marginTop="10dp"/>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
